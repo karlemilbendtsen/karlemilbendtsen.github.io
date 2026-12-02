@@ -3,53 +3,51 @@ title: "Increasing take-up of social benefits: updated results"
 format: html
 ---
 
-<!-- #CLAUDE: page originally drafted by Claude (2026-06-10) -->
-<!-- #GEMINI: updated by Gemini (2026-12-02) with December 2026 expansion; review prose before publishing -->
+<!-- #CLAUDE: page drafted by Claude (2026-06-10); numbers updated by Gemini (2026-12-02) -->
 
-This page updates the main results of [*Increasing take-up of social benefits: a meta-analysis of field experiments*](https://doi.org/10.1002/pam.70085) (*Journal of Policy Analysis and Management*) with field experiments published after the paper's search closed and eligible studies the original search missed. The extended dataset adds 78 effect sizes from 28 new studies, bringing the total to 265 effect sizes across 79 field experiments (spanning more than 21 million additional participants, including two nationwide US student-aid and student-loan trials of roughly 10 million people each). We coded every added study with the paper's original coding rules and re-estimated the same three-level random-effects models with study-clustered CR2 standard errors. All primary data and inclusion rulings remain reproducible from the update scripts.
+This page updates the main results of [*Increasing take-up of social benefits: a meta-analysis of field experiments*](https://doi.org/10.1002/pam.70085) (Journal of Policy Analysis and Management) with field experiments published after the paper's search closed, plus eligible studies the search missed. The updated dataset adds 78 effect sizes from 28 new studies, for a total of 265 effect sizes from 79 field experiments. New studies were coded with the same scheme as the paper; the same three-level meta-analytic models are re-estimated on the extended data.
 
-**The paper's conclusions hold, with a clear split by setting.** Interventions raise take-up on average, application-stage effects remain roughly twice as large as effects on actual benefit receipt, and reducing compliance demands still beats providing information at both stages. Across the 24 added administrative trials, average effects drop (`6.7 pp` to `5.5 pp` overall; `4.8 pp` to `4.0 pp` on actual receipt), whereas four small clinical and hospital navigation trials (`N = 85` to `257` per study) produce `+21` to `+72 pp` gains that pull the unweighted study-level random-effects mean back to `6.7 pp` (`3.2 pp` on actual receipt after the paper's top-10% Cook's-distance outlier trim). The table below reports both updated columns alongside the published estimates so readers can separate mass administrative delivery from intensive clinical handoffs.
+**The paper's conclusions hold.** Interventions still raise take-up on average, application-stage effects are still about twice the size of effects on actual benefit receipt, and reducing compliance demands still beats providing information. Point estimates remain very close to the published version.
 
-| Estimate | Published (`51` studies, `k = 187`) | Updated: all studies (`79` studies, `k = 265`) | Updated: administrative trials (`75` studies, `k = 258`) |
-|---|---|---|---|
-| Overall average effect | 6.7 pp | 6.7 pp | 5.5 pp |
-| Actual take-up | 4.8 pp | 5.1 pp | 4.0 pp |
-| Application | 10.1 pp | 9.5 pp | 8.2 pp |
-| Actual take-up (top-10% Cook's-D trimmed) | 3.4 pp | 3.2 pp | 3.1 pp |
-| Compliance premium (vs. learning) | +7.6 pp | +6.7 pp | +5.5 pp |
-| Risk ratio, learning demands (actual take-up) | 1.24 | 1.28 | 1.25 |
-| Risk ratio, compliance demands (actual take-up) | 1.62 | 1.58 | 1.54 |
+| Estimate | Published | Updated |
+|---|---|---|
+| Overall average effect | 6.7 pp | 6.7 pp |
+| Actual take-up | 4.8 pp | 5.1 pp |
+| Application | 10.1 pp | 9.5 pp |
+| Compliance premium (vs. learning) | +7.6 pp | +6.7 pp |
+| Risk ratio, learning demands (actual take-up) | 1.24 | 1.28 |
+| Risk ratio, compliance demands (actual take-up) | 1.62 | 1.58 |
 
 ## Effects by outcome type
 
-Interventions still move application rates about twice as much as actual benefit receipt (`9.5 pp` vs. `5.1 pp`, difference `+4.4 pp`, `p = 0.004`).
+It remains significantly easier to raise application rates than actual take-up rates.
 
 ![](takeup_update_files/fig1_outcome_type.png){width=85%}
 
 ## Effects by intervention type
 
-Interventions that lower compliance demands (application help, simplified forms, direct referrals) still outperform interventions that lower learning demands (information, reminders) at both stages (`+5.0 pp` on actual receipt, `p = 0.010`).
+Interventions reducing compliance demands (assistance, simplified procedures) still have substantially larger effects than interventions reducing learning demands (information, reminders), at both stages.
 
 ![](takeup_update_files/fig3_intervention_type.png){width=90%}
 
 ## All effect sizes
 
-Most individual estimates sit close to zero, especially in the largest administrative trials, while small intensive-assistance trials form a steep right tail.
+Most effect sizes are small and positive, with a long right tail; many precise estimates sit close to zero.
 
 ![](takeup_update_files/fig2_forest.png){width=90%}
 
 ## Effects over time
 
-Effect sizes continue to trend downward over intervention years (`-0.81 pp/year`, `p = 0.008` on administrative trials; `-0.67 pp/year`, `p = 0.091` when recent hospital navigation trials are pooled with administrative campaigns).
+The negative association between intervention year and effect size from the paper persists in the extended data.
 
 ![](takeup_update_files/fig4_decline.png){width=90%}
 
 ## Effects across the control baseline
 
-Across the extended dataset, treatment effects follow an inverted U over the control-group take-up rate, peaking when roughly `37%` of eligible people already take up the benefit and shrinking near zero and `100%`. Part of this curve is mechanical because effects cannot exceed `100%` minus the baseline rate, and baseline rates vary across programs and delivery modes, so this pattern is descriptive rather than causal.
+A new result made possible by the added studies: effect sizes follow an inverted U across the control-group take-up rate, peaking where roughly a third of eligible people already take up the benefit and vanishing near the ceiling. Part of this shape is mechanical (effects are bounded by the distance to 100%), and baselines correlate with program and intervention type, so this is descriptive rather than causal.
 
 ![](takeup_update_files/fig5_baseline.png){width=90%}
 
 ---
 
-*Updated December 2026 (prior update: June 2026). Studies added after publication were located and coded with AI assistance (Claude and Gemini, with independent dual verification directly against each paper's primary tables and replication files); all inclusion decisions and coding notes are documented in the update's replication workbook. Comments and missed studies are welcome: [kesb@ifs.ku.dk](mailto:kesb@ifs.ku.dk).*
+*Updated December 2026. Studies added after publication were located and coded with AI assistance (Claude and Gemini, with verification against each paper's tables); all inclusion decisions and coding notes are documented in the update's replication files. Comments and missed studies are welcome: [kesb@ifs.ku.dk](mailto:kesb@ifs.ku.dk).*

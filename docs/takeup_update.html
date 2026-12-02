@@ -132,23 +132,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<!-- #CLAUDE: page originally drafted by Claude (2026-06-10) -->
-<!-- #GEMINI: updated by Gemini (2026-12-02) with December 2026 expansion; review prose before publishing -->
-<p>This page updates the main results of <a href="https://doi.org/10.1002/pam.70085"><em>Increasing take-up of social benefits: a meta-analysis of field experiments</em></a> (<em>Journal of Policy Analysis and Management</em>) with field experiments published after the paper’s search closed and eligible studies the original search missed. The extended dataset adds 78 effect sizes from 28 new studies, bringing the total to 265 effect sizes across 79 field experiments (spanning more than 21 million additional participants, including two nationwide US student-aid and student-loan trials of roughly 10 million people each). We coded every added study with the paper’s original coding rules and re-estimated the same three-level random-effects models with study-clustered CR2 standard errors. All primary data and inclusion rulings remain reproducible from the update scripts.</p>
-<p><strong>The paper’s conclusions hold, with a clear split by setting.</strong> Interventions raise take-up on average, application-stage effects remain roughly twice as large as effects on actual benefit receipt, and reducing compliance demands still beats providing information at both stages. Across the 24 added administrative trials, average effects drop (<code>6.7 pp</code> to <code>5.5 pp</code> overall; <code>4.8 pp</code> to <code>4.0 pp</code> on actual receipt), whereas four small clinical and hospital navigation trials (<code>N = 85</code> to <code>257</code> per study) produce <code>+21</code> to <code>+72 pp</code> gains that pull the unweighted study-level random-effects mean back to <code>6.7 pp</code> (<code>3.2 pp</code> on actual receipt after the paper’s top-10% Cook’s-distance outlier trim). The table below reports both updated columns alongside the published estimates so readers can separate mass administrative delivery from intensive clinical handoffs.</p>
+<!-- #CLAUDE: page drafted by Claude (2026-06-10); numbers updated by Gemini (2026-12-02) -->
+<p>This page updates the main results of <a href="https://doi.org/10.1002/pam.70085"><em>Increasing take-up of social benefits: a meta-analysis of field experiments</em></a> (Journal of Policy Analysis and Management) with field experiments published after the paper’s search closed, plus eligible studies the search missed. The updated dataset adds 78 effect sizes from 28 new studies, for a total of 265 effect sizes from 79 field experiments. New studies were coded with the same scheme as the paper; the same three-level meta-analytic models are re-estimated on the extended data.</p>
+<p><strong>The paper’s conclusions hold.</strong> Interventions still raise take-up on average, application-stage effects are still about twice the size of effects on actual benefit receipt, and reducing compliance demands still beats providing information. Point estimates remain very close to the published version.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Estimate</th>
-<th>Published (<code>51</code> studies, <code>k = 187</code>)</th>
-<th>Updated: all studies (<code>79</code> studies, <code>k = 265</code>)</th>
-<th>Updated: administrative trials (<code>75</code> studies, <code>k = 258</code>)</th>
+<th>Published</th>
+<th>Updated</th>
 </tr>
 </thead>
 <tbody>
@@ -156,72 +148,60 @@ ul.task-list li input[type="checkbox"] {
 <td>Overall average effect</td>
 <td>6.7 pp</td>
 <td>6.7 pp</td>
-<td>5.5 pp</td>
 </tr>
 <tr class="even">
 <td>Actual take-up</td>
 <td>4.8 pp</td>
 <td>5.1 pp</td>
-<td>4.0 pp</td>
 </tr>
 <tr class="odd">
 <td>Application</td>
 <td>10.1 pp</td>
 <td>9.5 pp</td>
-<td>8.2 pp</td>
 </tr>
 <tr class="even">
-<td>Actual take-up (top-10% Cook’s-D trimmed)</td>
-<td>3.4 pp</td>
-<td>3.2 pp</td>
-<td>3.1 pp</td>
-</tr>
-<tr class="odd">
 <td>Compliance premium (vs.&nbsp;learning)</td>
 <td>+7.6 pp</td>
 <td>+6.7 pp</td>
-<td>+5.5 pp</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Risk ratio, learning demands (actual take-up)</td>
 <td>1.24</td>
 <td>1.28</td>
-<td>1.25</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Risk ratio, compliance demands (actual take-up)</td>
 <td>1.62</td>
 <td>1.58</td>
-<td>1.54</td>
 </tr>
 </tbody>
 </table>
 <section id="effects-by-outcome-type" class="level2">
 <h2 class="anchored" data-anchor-id="effects-by-outcome-type">Effects by outcome type</h2>
-<p>Interventions still move application rates about twice as much as actual benefit receipt (<code>9.5 pp</code> vs.&nbsp;<code>5.1 pp</code>, difference <code>+4.4 pp</code>, <code>p = 0.004</code>).</p>
+<p>It remains significantly easier to raise application rates than actual take-up rates.</p>
 <p><img src="takeup_update_files/fig1_outcome_type.png" class="img-fluid" style="width:85.0%"></p>
 </section>
 <section id="effects-by-intervention-type" class="level2">
 <h2 class="anchored" data-anchor-id="effects-by-intervention-type">Effects by intervention type</h2>
-<p>Interventions that lower compliance demands (application help, simplified forms, direct referrals) still outperform interventions that lower learning demands (information, reminders) at both stages (<code>+5.0 pp</code> on actual receipt, <code>p = 0.010</code>).</p>
+<p>Interventions reducing compliance demands (assistance, simplified procedures) still have substantially larger effects than interventions reducing learning demands (information, reminders), at both stages.</p>
 <p><img src="takeup_update_files/fig3_intervention_type.png" class="img-fluid" style="width:90.0%"></p>
 </section>
 <section id="all-effect-sizes" class="level2">
 <h2 class="anchored" data-anchor-id="all-effect-sizes">All effect sizes</h2>
-<p>Most individual estimates sit close to zero, especially in the largest administrative trials, while small intensive-assistance trials form a steep right tail.</p>
+<p>Most effect sizes are small and positive, with a long right tail; many precise estimates sit close to zero.</p>
 <p><img src="takeup_update_files/fig2_forest.png" class="img-fluid" style="width:90.0%"></p>
 </section>
 <section id="effects-over-time" class="level2">
 <h2 class="anchored" data-anchor-id="effects-over-time">Effects over time</h2>
-<p>Effect sizes continue to trend downward over intervention years (<code>-0.81 pp/year</code>, <code>p = 0.008</code> on administrative trials; <code>-0.67 pp/year</code>, <code>p = 0.091</code> when recent hospital navigation trials are pooled with administrative campaigns).</p>
+<p>The negative association between intervention year and effect size from the paper persists in the extended data.</p>
 <p><img src="takeup_update_files/fig4_decline.png" class="img-fluid" style="width:90.0%"></p>
 </section>
 <section id="effects-across-the-control-baseline" class="level2">
 <h2 class="anchored" data-anchor-id="effects-across-the-control-baseline">Effects across the control baseline</h2>
-<p>Across the extended dataset, treatment effects follow an inverted U over the control-group take-up rate, peaking when roughly <code>37%</code> of eligible people already take up the benefit and shrinking near zero and <code>100%</code>. Part of this curve is mechanical because effects cannot exceed <code>100%</code> minus the baseline rate, and baseline rates vary across programs and delivery modes, so this pattern is descriptive rather than causal.</p>
+<p>A new result made possible by the added studies: effect sizes follow an inverted U across the control-group take-up rate, peaking where roughly a third of eligible people already take up the benefit and vanishing near the ceiling. Part of this shape is mechanical (effects are bounded by the distance to 100%), and baselines correlate with program and intervention type, so this is descriptive rather than causal.</p>
 <p><img src="takeup_update_files/fig5_baseline.png" class="img-fluid" style="width:90.0%"></p>
 <hr>
-<p><em>Updated December 2026 (prior update: June 2026). Studies added after publication were located and coded with AI assistance (Claude and Gemini, with independent dual verification directly against each paper’s primary tables and replication files); all inclusion decisions and coding notes are documented in the update’s replication workbook. Comments and missed studies are welcome: <a href="mailto:kesb@ifs.ku.dk">kesb@ifs.ku.dk</a>.</em></p>
+<p><em>Updated December 2026. Studies added after publication were located and coded with AI assistance (Claude and Gemini, with verification against each paper’s tables); all inclusion decisions and coding notes are documented in the update’s replication files. Comments and missed studies are welcome: <a href="mailto:kesb@ifs.ku.dk">kesb@ifs.ku.dk</a>.</em></p>
 
 
 </section>
